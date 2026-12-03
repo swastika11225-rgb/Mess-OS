@@ -1,9 +1,9 @@
-# Annapurna MessOS — Hostel Mess Management System
+# MessOS — Hostel Mess Management System
 
 ## Project structure
 
 ```text
-Annapurna-MessOS/
+Mess-OS/
 ├── index.html
 ├── css/
 │   └── styles.css
